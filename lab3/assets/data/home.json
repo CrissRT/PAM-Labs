@@ -1,0 +1,38 @@
+{
+  "quickActions": [
+    { "id": "book",  "label": "Book appointment",      "icon": "assets/images/bookAppointment.png"  },
+    { "id": "video", "label": "Instant video consult", "icon": "assets/images/instantVideoConsult.png" },
+    { "id": "meds",  "label": "Medicines",             "icon": "assets/images/medicines.png"  },
+    { "id": "labs",  "label": "Lab tests",             "icon": "assets/images/labTests.png"   },
+    { "id": "Emer",  "label": "Emergency",             "icon": "assets/images/emergency.png"   }
+  ],
+  "specialities": [
+    { "id": "eye",    "name": "Eye Specialist", "icon": "assets/images/eyeSpecialist.svg"   },
+    { "id": "dent",   "name": "Dentist",        "icon": "assets/images/dentist.svg" },
+    { "id": "cardio", "name": "Cardiologist",   "icon": "assets/images/cardiologist.svg" },
+    { "id": "pulmo",  "name": "Pulmonologist",  "icon": "assets/images/pulmonologist.svg" },
+    { "id": "Physio",   "name": "Physiotherapy",        "icon": "assets/images/physiotherapist.svg" }
+  ],
+  "specialists": [
+    {
+      "id": "d1",
+      "name": "Dr. Ahmed Khan",
+      "speciality": "General Practitioners",
+      "rating": 4.6,
+      "fee": 300,
+      "currency": "৳",
+      "isFavorite": false,
+      "image": "assets/images/drAhmedKhan.png"
+    },
+    {
+      "id": "d2",
+      "name": "Dr. Warner Miller",
+      "speciality": "Cardiologist",
+      "rating": 4.8,
+      "fee": 1000,
+      "currency": "৳",
+      "isFavorite": true,
+      "image": "assets/images/drWarnerMiller.png"
+    }
+  ]
+}

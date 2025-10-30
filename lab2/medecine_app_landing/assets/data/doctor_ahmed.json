@@ -1,0 +1,39 @@
+{
+  "id": "d1",
+  "name": "Dr. Ahmed Khan",
+  "speciality": "Orthopedist",
+  "degree": "MBBS, MS (Ortho)",
+  "rating": 4.6,
+  "yearsOfWork": 11,
+  "patients": 180,
+  "fee": 900,
+  "currency": "৳",
+  "avatar": "assets/images/drAhmedKhan.png",
+
+  "hospital": {
+    "name": "City Orthopedic Center",
+    "address": "Gulshan, Dhaka",
+    "wait": "15 mins or less wait time",
+    "moreClinics": 1
+  },
+
+  "tabs": ["Info", "History", "Review"],
+
+  "timeFilters": ["Today", "Tomorrow", "19 Oct"],
+  "timeSlots": {
+    "Today": ["06:00 - 06:30", "06:30 - 07:00"],
+    "Tomorrow": ["06:00 - 06:30", "06:30 - 07:00", "07:00 - 07:30"],
+    "19 Oct": ["06:00 - 06:30"]
+  },
+
+  "timing": [
+    { "day": "Monday", "hours": "09:00 AM  -  05:00 PM" },
+    { "day": "Tuesday", "hours": "09:00 AM  -  05:00 PM" },
+    { "day": "Wednesday", "hours": "Closed" }
+  ],
+
+  "locations": [
+    { "title": "Gulshan", "subtitle": "City Orthopedic Center" },
+    { "title": "Banani", "subtitle": "Ortho Care Clinic" }
+  ]
+}
