@@ -1,0 +1,39 @@
+{
+  "id": "d2",
+  "name": "Dr. Warner Miller",
+  "speciality": "Cardiologist",
+  "degree": "MBBS",
+  "rating": 4.3,
+  "yearsOfWork": 14,
+  "patients": 125,
+  "fee": 1000,
+  "currency": "৳",
+  "avatar": "assets/images/drWarnerMiller.png",
+
+  "hospital": {
+    "name": "Evercare Hospital Ltd.",
+    "address": "Boshundhora, Dhaka",
+    "wait": "20 mins or less wait time",
+    "moreClinics": 2
+  },
+
+  "tabs": ["Info", "History", "Review"],
+
+  "timeFilters": ["Today", "Tomorrow", "17 Oct"],
+  "timeSlots": {
+    "Today": [],
+    "Tomorrow": ["06:00 - 06:30", "06:30 - 07:00", "07:00 - 07:30"],
+    "17 Oct": ["06:00 - 06:30", "06:30 - 07:00"]
+  },
+
+  "timing": [
+    { "day": "Monday", "hours": "09:00 AM  -  05:00 PM" },
+    { "day": "Tuesday", "hours": "Closed" },
+    { "day": "Wednesday", "hours": "09:00 AM  -  05:00 PM" }
+  ],
+
+  "locations": [
+    { "title": "Shahbag", "subtitle": "BSSMU - Bangabandhu Med. Univ." },
+    { "title": "Boshundhora", "subtitle": "Evercare Hospital Ltd" }
+  ]
+}

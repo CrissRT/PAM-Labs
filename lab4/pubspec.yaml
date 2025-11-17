@@ -1,0 +1,34 @@
+name: medecine_app_landing
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  go_router: ^14.2.0
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.10+1
+  flutter_bloc: ^8.1.3
+  equatable: ^2.0.5
+  http: ^1.2.0
+  dartz: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/data/home.json
+    - assets/data/doctor_ahmed.json
+    - assets/data/doctor_emma.json
